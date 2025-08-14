@@ -1,0 +1,1 @@
+node_modules/logs .log npm-debug.log test-results/ playwright-report/ .env .DS_Store Thumbs.db
